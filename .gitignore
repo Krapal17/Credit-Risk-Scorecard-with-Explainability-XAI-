@@ -1,0 +1,47 @@
+# Data files
+data/
+*.csv
+*.zip
+
+# Models
+models/*.pkl
+models/*.joblib
+models/*.txt
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environment
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (keep PDF, ignore drafts)
+reports/*.html
+
+# Profiling reports
+*.html
+!app/**/*.html
